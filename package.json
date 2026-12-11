@@ -1,13 +1,15 @@
 {
-  "name": "black-vor-telegram-bot",
-  "version": "1.0.0",
-  "description": "The ultimate dark hacking assistant created by king×cifera",
-  "main": "api/index.js",
+  "name": "black-vor-pro-v5",
+  "version": "5.0.0",
+  "description": "The Ultimate Zero-Cost Dark AI by king×cifera",
   "scripts": {
     "start": "node api/index.js"
   },
   "dependencies": {
     "node-telegram-bot-api": "^0.66.0",
-    "openai": "^4.0.0"
+    "openai": "^4.38.0",
+    "axios": "^1.6.0",
+    "crypto-js": "^4.2.0",
+    "cheerio": "^1.0.0-rc.12"
   }
 }
